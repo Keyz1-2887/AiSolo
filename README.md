@@ -1,0 +1,2 @@
+# AiSolo
+AiSolo installer
